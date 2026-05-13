@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Términos y Condiciones - Nuva Method</title>
+    <title>Terms of Service & Privacy Policy - Nuva Method</title>
     <style>
         * {
             margin: 0;
@@ -49,6 +49,42 @@
             opacity: 0.8;
         }
 
+        .tabs {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 24px;
+        }
+
+        .tab-btn {
+            flex: 1;
+            padding: 14px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            background: #e0e0e0;
+            color: #666;
+            transition: all 0.2s;
+        }
+
+        .tab-btn.active {
+            background: #1a1a2e;
+            color: white;
+        }
+
+        .tab-btn:hover:not(.active) {
+            background: #ccc;
+        }
+
+        .section {
+            display: none;
+        }
+
+        .section.active {
+            display: block;
+        }
+
         .card {
             background: white;
             border-radius: 8px;
@@ -65,6 +101,12 @@
             border-bottom: 2px solid #e0e0e0;
         }
 
+        .card h4 {
+            font-size: 1rem;
+            color: #16213e;
+            margin: 14px 0 8px;
+        }
+
         .card p {
             margin-bottom: 10px;
             color: #555;
@@ -79,6 +121,14 @@
             margin-bottom: 6px;
         }
 
+        .card strong {
+            color: #333;
+        }
+
+        .card a {
+            color: #1a1a2e;
+        }
+
         .footer {
             text-align: center;
             padding: 20px;
@@ -90,151 +140,302 @@
             .header h1 { font-size: 1.4rem; }
             .header h2 { font-size: 1.1rem; }
             .card { padding: 16px; }
+            .tab-btn { font-size: 0.85rem; padding: 12px 8px; }
         }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="header">
-            <h1>TÉRMINOS Y CONDICIONES DE USO</h1>
+            <h1>LEGAL NOTICES</h1>
             <h2>Nuva Method</h2>
-            <p class="date">Última actualización: 06/05/2026</p>
+            <p class="date">Last updated: May 13, 2026</p>
         </div>
 
-        <div class="card">
-            <h3>1. ACEPTACIÓN DE LOS TÉRMINOS</h3>
-            <p>Al descargar, acceder o utilizar la aplicación Nuva Method (en adelante, la "Aplicación"), el usuario acepta cumplir con los presentes Términos y Condiciones.</p>
-            <p>Si el usuario no está de acuerdo con estos términos, deberá abstenerse de utilizar la Aplicación.</p>
+        <div class="tabs">
+            <button class="tab-btn active" onclick="switchTab('terms')">Terms of Service</button>
+            <button class="tab-btn" onclick="switchTab('privacy')">Privacy Policy</button>
         </div>
 
-        <div class="card">
-            <h3>2. DESCRIPCIÓN DEL SERVICIO</h3>
-            <p>Nuva Method es una aplicación enfocada en fitness, entrenamiento físico, bienestar y seguimiento de actividad física.</p>
-            <p>La Aplicación puede incluir:</p>
-            <ul>
-                <li>Rutinas de entrenamiento</li>
-                <li>Programas fitness</li>
-                <li>Seguimiento de progreso físico</li>
-                <li>Registro de actividad física</li>
-                <li>Contenido educativo relacionado con ejercicio y bienestar</li>
-                <li>Herramientas de seguimiento corporal y rendimiento</li>
-            </ul>
-            <p>Nuva Method no ofrece servicios médicos ni diagnósticos profesionales.</p>
+        <!-- ==================== TERMS OF SERVICE ==================== -->
+        <div id="terms" class="section active">
+
+            <div class="card">
+                <h3>1. ACCEPTANCE OF TERMS</h3>
+                <p>By downloading, accessing, or using the Nuva Method application (hereinafter, the "App"), you agree to be bound by these Terms and Conditions.</p>
+                <p>If you do not agree with these terms, you must refrain from using the App.</p>
+            </div>
+
+            <div class="card">
+                <h3>2. SERVICE DESCRIPTION</h3>
+                <p>Nuva Method is an app focused on fitness, physical training, wellness, and physical activity tracking.</p>
+                <p>The App may include:</p>
+                <ul>
+                    <li>Training routines</li>
+                    <li>Fitness programs</li>
+                    <li>Physical progress tracking</li>
+                    <li>Physical activity logging</li>
+                    <li>Educational content related to exercise and wellness</li>
+                    <li>Body and performance tracking tools</li>
+                </ul>
+                <p>Nuva Method does not offer medical services or professional diagnoses.</p>
+            </div>
+
+            <div class="card">
+                <h3>3. USER REGISTRATION</h3>
+                <p>To access certain features, you must create an account by providing truthful, complete, and up-to-date information.</p>
+                <p>You are responsible for:</p>
+                <ul>
+                    <li>Maintaining the confidentiality of your credentials</li>
+                    <li>All activities performed from your account</li>
+                    <li>Keeping your information updated</li>
+                </ul>
+                <p>Nuva Method may suspend or terminate accounts with false information, suspicious activity, or misuse of the platform.</p>
+            </div>
+
+            <div class="card">
+                <h3>4. PROPER USE OF THE APP</h3>
+                <p>You agree to:</p>
+                <ul>
+                    <li>Use the App in accordance with applicable law</li>
+                    <li>Not engage in fraudulent activities</li>
+                    <li>Not impair the operation or security of the platform</li>
+                    <li>Not attempt unauthorized access to systems or data</li>
+                    <li>Not use the App for illegal purposes</li>
+                </ul>
+                <p>Prohibited actions include:</p>
+                <ul>
+                    <li>Mass data extraction</li>
+                    <li>Reverse engineering</li>
+                    <li>Distributing malware or malicious software</li>
+                    <li>Altering or compromising the App's functionality</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>5. PHYSICAL ACTIVITY DISCLAIMER</h3>
+                <p>The content available in Nuva Method is for informational and educational purposes related to fitness and wellness.</p>
+                <p>You acknowledge that:</p>
+                <ul>
+                    <li>All physical activity involves inherent risks</li>
+                    <li>You should consult a physician or health professional before starting any training program</li>
+                    <li>You are responsible for knowing your physical limits and medical conditions</li>
+                </ul>
+                <p>Nuva Method does not guarantee specific physical results and shall not be liable for injuries, physical harm, or damages arising from the performance of exercises or routines shown in the App.</p>
+            </div>
+
+            <div class="card">
+                <h3>6. DATA STORAGE AND MANAGEMENT</h3>
+                <p>Nuva Method uses third-party technology services for storing and managing user information.</p>
+                <p>The App uses the Supabase platform for storage, authentication, and administration of certain data related to the operation of the platform.</p>
+                <p>You acknowledge and agree that some of your information may be processed and stored through secure infrastructure provided by third-party technology providers.</p>
+                <p>Nuva Method implements reasonable security measures to protect personal information; however, no system can guarantee absolute security.</p>
+            </div>
+
+            <div class="card">
+                <h3>7. INTELLECTUAL PROPERTY</h3>
+                <p>All content in the App, including text, routines, designs, logos, images, videos, code, and visual elements, is owned by Nuva Method or used under appropriate licenses.</p>
+                <p>Unauthorized reproduction, distribution, modification, commercialization, or copying of content is prohibited without prior written authorization.</p>
+            </div>
+
+            <div class="card">
+                <h3>8. SERVICE TERMINATION</h3>
+                <p>Nuva Method may suspend or terminate your access in case of:</p>
+                <ul>
+                    <li>Violation of these Terms</li>
+                    <li>Misuse of the platform</li>
+                    <li>Fraudulent or suspicious activities</li>
+                    <li>Conduct affecting the security or stability of the system</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>9. LIMITATION OF LIABILITY</h3>
+                <p>The App is provided "as is" and "as available."</p>
+                <p>Nuva Method does not guarantee:</p>
+                <ul>
+                    <li>Uninterrupted availability</li>
+                    <li>Error-free operation</li>
+                    <li>Absolute compatibility with all devices</li>
+                </ul>
+                <p>Nuva Method shall not be liable for:</p>
+                <ul>
+                    <li>Technical failures</li>
+                    <li>Data loss</li>
+                    <li>Service interruptions</li>
+                    <li>Indirect damages arising from the use of the App</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>10. MODIFICATIONS</h3>
+                <p>Nuva Method may modify these Terms and Conditions at any time. Changes will take effect once published within the App or through official channels.</p>
+            </div>
+
+            <div class="card">
+                <h3>11. GOVERNING LAW</h3>
+                <p>These Terms and Conditions shall be governed by and construed in accordance with the laws of Mexico.</p>
+            </div>
+
+            <div class="card">
+                <h3>12. CONTACT</h3>
+                <p>For questions, clarifications, or support related to the App, you can contact us at:</p>
+                <p><strong>Email:</strong> <a href="mailto:soporte@nuvamethod.com">soporte@nuvamethod.com</a></p>
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>3. REGISTRO DE USUARIO</h3>
-            <p>Para acceder a ciertas funcionalidades, el usuario deberá crear una cuenta proporcionando información veraz, completa y actualizada.</p>
-            <p>El usuario es responsable de:</p>
-            <ul>
-                <li>Mantener la confidencialidad de sus credenciales</li>
-                <li>Todas las actividades realizadas desde su cuenta</li>
-                <li>Mantener actualizada su información</li>
-            </ul>
-            <p>Nuva Method podrá suspender o cancelar cuentas con información falsa, actividades sospechosas o uso indebido de la plataforma.</p>
-        </div>
+        <!-- ==================== PRIVACY POLICY ==================== -->
+        <div id="privacy" class="section">
 
-        <div class="card">
-            <h3>4. USO ADECUADO DE LA APLICACIÓN</h3>
-            <p>El usuario se compromete a:</p>
-            <ul>
-                <li>Utilizar la Aplicación conforme a la legislación aplicable</li>
-                <li>No realizar actividades fraudulentas</li>
-                <li>No afectar el funcionamiento o seguridad de la plataforma</li>
-                <li>No intentar acceder sin autorización a sistemas o datos</li>
-                <li>No utilizar la Aplicación para fines ilegales</li>
-            </ul>
-            <p>Queda prohibido:</p>
-            <ul>
-                <li>Extraer datos masivamente</li>
-                <li>Realizar ingeniería inversa</li>
-                <li>Distribuir malware o software malicioso</li>
-                <li>Alterar o vulnerar el funcionamiento de la Aplicación</li>
-            </ul>
-        </div>
+            <div class="card">
+                <h3>PRIVACY POLICY</h3>
+                <p>This Privacy Policy explains how Nuva Method ("we," "us," or "our") collects, uses, discloses, and safeguards your information when you use our mobile application. Please read this policy carefully. By using the App, you consent to the practices described in this Privacy Policy.</p>
+            </div>
 
-        <div class="card">
-            <h3>5. RESPONSABILIDAD SOBRE ACTIVIDAD FÍSICA</h3>
-            <p>El contenido disponible en Nuva Method tiene fines informativos y educativos relacionados con fitness y bienestar.</p>
-            <p>El usuario reconoce que:</p>
-            <ul>
-                <li>Toda actividad física implica riesgos</li>
-                <li>Debe consultar a un médico o profesional de salud antes de iniciar cualquier programa de entrenamiento</li>
-                <li>Es responsable de conocer sus límites físicos y condiciones médicas</li>
-            </ul>
-            <p>Nuva Method no garantiza resultados físicos específicos y no será responsable por lesiones, afectaciones físicas o daños derivados de la realización de ejercicios o rutinas mostradas en la Aplicación.</p>
-        </div>
+            <div class="card">
+                <h3>1. INFORMATION WE COLLECT</h3>
+                <p>We may collect the following types of information:</p>
+                <h4>a) Personal Information You Provide</h4>
+                <ul>
+                    <li><strong>Account Information:</strong> Name, email address, and password when you create an account.</li>
+                    <li><strong>Profile Information:</strong> Age, height, weight, and fitness goals that you voluntarily provide.</li>
+                    <li><strong>Communications:</strong> Information you provide when contacting us for support.</li>
+                </ul>
+                <h4>b) Information Collected Automatically</h4>
+                <ul>
+                    <li><strong>Usage Data:</strong> Information about how you interact with the App, including features used, time spent, and interactions.</li>
+                    <li><strong>Device Information:</strong> Device type, operating system version, unique device identifiers (such as App Set ID), and mobile network information.</li>
+                    <li><strong>Activity Data:</strong> Workout logs, exercise completion data, physical progress metrics, and performance tracking information.</li>
+                </ul>
+            </div>
 
-        <div class="card">
-            <h3>6. ALMACENAMIENTO Y GESTIÓN DE INFORMACIÓN</h3>
-            <p>Nuva Method utiliza servicios tecnológicos de terceros para el almacenamiento y gestión de información de los usuarios.</p>
-            <p>La Aplicación utiliza la plataforma Supabase para el almacenamiento, autenticación y administración de ciertos datos relacionados con el funcionamiento de la plataforma.</p>
-            <p>El usuario reconoce y acepta que parte de su información podrá ser procesada y almacenada mediante infraestructura segura proporcionada por terceros tecnológicos.</p>
-            <p>Nuva Method implementa medidas razonables de seguridad para proteger la información personal; sin embargo, ningún sistema puede garantizar seguridad absoluta.</p>
-        </div>
+            <div class="card">
+                <h3>2. HOW WE USE YOUR INFORMATION</h3>
+                <p>We use the collected information for the following purposes:</p>
+                <ul>
+                    <li>To provide, operate, and maintain the App and its features</li>
+                    <li>To personalize your experience, including training recommendations and progress tracking</li>
+                    <li>To communicate with you, including sending service-related notifications and updates</li>
+                    <li>To analyze usage patterns and improve the App's functionality and user experience</li>
+                    <li>To detect, prevent, and address technical issues, fraud, and abuse</li>
+                    <li>To comply with legal obligations and enforce our terms</li>
+                </ul>
+                <p>We do <strong>not</strong> sell your personal or sensitive user data to third parties. The App Set ID is used solely for analytics and fraud prevention purposes and is not used for advertising personalization or connected to any personal identifiers.</p>
+            </div>
 
-        <div class="card">
-            <h3>7. PROPIEDAD INTELECTUAL</h3>
-            <p>Todo el contenido de la Aplicación, incluyendo textos, rutinas, diseños, logotipos, imágenes, videos, código y elementos visuales, es propiedad de Nuva Method o cuenta con las licencias correspondientes.</p>
-            <p>Queda prohibido:</p>
-            <ul>
-                <li>Copiar</li>
-                <li>Distribuir</li>
-                <li>Modificar</li>
-                <li>Comercializar</li>
-                <li>Reproducir contenido sin autorización previa por escrito</li>
-            </ul>
-        </div>
+            <div class="card">
+                <h3>3. DATA SHARING AND DISCLOSURE</h3>
+                <p>We may share your information in the following circumstances:</p>
+                <h4>a) Service Providers</h4>
+                <p>We engage trusted third-party service providers to help us operate the App. These include:</p>
+                <ul>
+                    <li><strong>Supabase:</strong> Used for database storage, authentication, and backend infrastructure. Supabase processes data in accordance with their privacy and security practices.</li>
+                </ul>
+                <p>These providers are contractually obligated to protect your data and may only use it for the purposes we specify.</p>
+                <h4>b) Legal Requirements</h4>
+                <p>We may disclose your information if required to do so by law or in response to valid legal requests by public authorities (e.g., a court or government agency).</p>
+                <h4>c) Business Transfers</h4>
+                <p>In the event of a merger, acquisition, or sale of assets, your information may be transferred as part of that transaction, with adequate notice provided to you.</p>
+                <h4>d) With Your Consent</h4>
+                <p>We may share your information for any other purpose with your explicit consent.</p>
+                <p>We do <strong>not</strong> share your personal data with third parties for their own direct marketing purposes.</p>
+            </div>
 
-        <div class="card">
-            <h3>8. TERMINACIÓN DEL SERVICIO</h3>
-            <p>Nuva Method podrá suspender o cancelar el acceso del usuario en caso de:</p>
-            <ul>
-                <li>Incumplimiento de estos Términos</li>
-                <li>Uso indebido de la plataforma</li>
-                <li>Actividades fraudulentas o sospechosas</li>
-                <li>Conductas que afecten la seguridad o estabilidad del sistema</li>
-            </ul>
-        </div>
+            <div class="card">
+                <h3>4. DATA SECURITY</h3>
+                <p>We implement appropriate technical and organizational security measures to protect your personal information, including:</p>
+                <ul>
+                    <li>Encryption of data in transit using modern cryptography (HTTPS/TLS)</li>
+                    <li>Secure storage of passwords using hashing algorithms</li>
+                    <li>Regular security assessments and monitoring</li>
+                    <li>Access controls limiting data access to authorized personnel only</li>
+                </ul>
+                <p>While we strive to protect your personal information, no method of transmission or storage is 100% secure. We cannot guarantee absolute security.</p>
+            </div>
 
-        <div class="card">
-            <h3>9. LIMITACIÓN DE RESPONSABILIDAD</h3>
-            <p>La Aplicación se proporciona "tal cual" y "según disponibilidad".</p>
-            <p>Nuva Method no garantiza:</p>
-            <ul>
-                <li>Disponibilidad ininterrumpida</li>
-                <li>Ausencia de errores</li>
-                <li>Compatibilidad absoluta con todos los dispositivos</li>
-            </ul>
-            <p>Nuva Method no será responsable por:</p>
-            <ul>
-                <li>Fallas técnicas</li>
-                <li>Pérdida de información</li>
-                <li>Interrupciones del servicio</li>
-                <li>Daños indirectos derivados del uso de la Aplicación</li>
-            </ul>
-        </div>
+            <div class="card">
+                <h3>5. DATA RETENTION AND DELETION</h3>
+                <p>We retain your personal information only as long as necessary to fulfill the purposes described in this Privacy Policy, or as required by applicable law.</p>
+                <p><strong>Account Data:</strong> If you delete your account, we will delete your personal data within a reasonable timeframe, unless we are required to retain certain information for legitimate legal, security, or fraud prevention reasons. In such cases, we will retain only the minimum data necessary and clearly inform you of our retention practices.</p>
+                <p><strong>Usage Data:</strong> Aggregated and anonymized usage data may be retained for analytical purposes after account deletion.</p>
+            </div>
 
-        <div class="card">
-            <h3>10. MODIFICACIONES</h3>
-            <p>Nuva Method podrá modificar estos Términos y Condiciones en cualquier momento.</p>
-            <p>Las modificaciones entrarán en vigor una vez publicadas dentro de la Aplicación o en los medios oficiales correspondientes.</p>
-        </div>
+            <div class="card">
+                <h3>6. ACCOUNT DELETION</h3>
+                <p>If you have created an account within the App, you have the right to request its deletion at any time.</p>
+                <p><strong>How to delete your account:</strong></p>
+                <ul>
+                    <li><strong>Within the App:</strong> Go to Settings &rarr; Account &rarr; Delete Account and follow the instructions.</li>
+                    <li><strong>Via website:</strong> Visit <a href="https://nuvamethod.com/account/deletion">https://nuvamethod.com/account/deletion</a> to submit a deletion request.</li>
+                    <li><strong>By email:</strong> Send your request to <a href="mailto:privacy@nuvamethod.com">privacy@nuvamethod.com</a> from the email address associated with your account.</li>
+                </ul>
+                <p>Upon receiving your verified deletion request, we will permanently delete your account and associated personal data within 30 days, subject to any legal retention requirements. Account deactivation, disabling, or freezing does not constitute deletion.</p>
+            </div>
 
-        <div class="card">
-            <h3>11. LEGISLACIÓN APLICABLE</h3>
-            <p>Estos Términos y Condiciones se regirán conforme a las leyes aplicables en México.</p>
-        </div>
+            <div class="card">
+                <h3>7. THIRD-PARTY SERVICES</h3>
+                <p>The App integrates third-party services that may collect information used to identify you. We ensure that our third-party providers comply with Google Play's Developer Program Policies regarding user data, including the prohibition on selling personal and sensitive user data.</p>
+                <p>We may also integrate third-party code (SDKs) for analytics and app functionality. These SDKs operate under their own privacy policies, and we encourage you to review them.</p>
+            </div>
 
-        <div class="card">
-            <h3>12. CONTACTO</h3>
-            <p>Para dudas, aclaraciones o soporte relacionado con la Aplicación, el usuario puede contactar a:</p>
-            <p><strong>Correo electrónico:</strong> <a href="mailto:soporte@nuvamethod.com">soporte@nuvamethod.com</a></p>
+            <div class="card">
+                <h3>8. CHILDREN'S PRIVACY</h3>
+                <p>The App is not directed at children under the age of 13 (or the applicable age of consent in your jurisdiction). We do not knowingly collect personal information from children. If we become aware that a child has provided us with personal information, we will take steps to delete such information promptly. If you believe a child has provided us with personal data, please contact us immediately.</p>
+            </div>
+
+            <div class="card">
+                <h3>9. YOUR RIGHTS AND CHOICES</h3>
+                <p>Depending on your jurisdiction, you may have the following rights regarding your personal information:</p>
+                <ul>
+                    <li><strong>Access:</strong> Request a copy of the personal data we hold about you.</li>
+                    <li><strong>Correction:</strong> Request that we correct inaccurate or incomplete data.</li>
+                    <li><strong>Deletion:</strong> Request deletion of your personal data (see Account Deletion section above).</li>
+                    <li><strong>Portability:</strong> Request a copy of your data in a structured, machine-readable format.</li>
+                    <li><strong>Objection:</strong> Object to the processing of your personal data for certain purposes.</li>
+                    <li><strong>Withdrawal of Consent:</strong> Withdraw your consent at any time where processing is based on consent.</li>
+                </ul>
+                <p>To exercise any of these rights, contact us at <a href="mailto:privacy@nuvamethod.com">privacy@nuvamethod.com</a>. We will respond to your request within the timeframe required by applicable law.</p>
+            </div>
+
+            <div class="card">
+                <h3>10. INTERNATIONAL DATA TRANSFERS</h3>
+                <p>Your information may be transferred to and processed in countries other than your own. We ensure that appropriate safeguards are in place to protect your personal information in accordance with applicable data protection laws.</p>
+                <p>If you are located in the European Economic Area (EEA), the United Kingdom, or Switzerland, we comply with applicable data protection frameworks, including ensuring an adequate level of protection for transfers of personal data.</p>
+            </div>
+
+            <div class="card">
+                <h3>11. CHANGES TO THIS PRIVACY POLICY</h3>
+                <p>We may update this Privacy Policy from time to time. We will notify you of material changes by posting the updated policy within the App and updating the "Last updated" date at the top. We encourage you to review this policy periodically.</p>
+            </div>
+
+            <div class="card">
+                <h3>12. CONTACT US</h3>
+                <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
+                <p><strong>Developer:</strong> Nuva Method</p>
+                <p><strong>Privacy Contact Email:</strong> <a href="mailto:privacy@nuvamethod.com">privacy@nuvamethod.com</a></p>
+                <p><strong>Support Email:</strong> <a href="mailto:soporte@nuvamethod.com">soporte@nuvamethod.com</a></p>
+                <p><strong>Account Deletion Requests:</strong> <a href="mailto:privacy@nuvamethod.com">privacy@nuvamethod.com</a> or visit <a href="https://nuvamethod.com/account/deletion">https://nuvamethod.com/account/deletion</a></p>
+            </div>
+
         </div>
 
         <div class="footer">
-            <p>&copy; 2026 Nuva Method. Todos los derechos reservados.</p>
+            <p>&copy; 2026 Nuva Method. All rights reserved.</p>
         </div>
     </div>
+
+    <script>
+        function switchTab(tab) {
+            document.querySelectorAll('.section').forEach(function(el) {
+                el.classList.remove('active');
+            });
+            document.querySelectorAll('.tab-btn').forEach(function(el) {
+                el.classList.remove('active');
+            });
+            document.getElementById(tab).classList.add('active');
+            document.querySelector('.tab-btn[onclick="switchTab(\'' + tab + '\')"]').classList.add('active');
+        }
+    </script>
 </body>
 </html>
